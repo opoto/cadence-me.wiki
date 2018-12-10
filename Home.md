@@ -1,10 +1,10 @@
 # Cadence Me!
 
-This simple app helps to cadence your workouts without an annoying a continuous metronome. I plays "bips" at configurable intervals, and allows scheduling different cadences along the workout.
+This simple app helps to cadence your workouts without an annoying and continuous metronome. It plays "bips" at configurable intervals, and allows scheduling different cadences along the workout.
 
 A workout is defined as a sequence of patterns, each defined as a specific line in the table.
 
-Click "**+**" symbol in the header line to create new patterns, or the trash icon at the right of a line to delete corresponding pattern.
+Click "**+**" symbol in the header line to create new patterns, or the trash icon at the right of a line to delete the corresponding pattern.
 
 For each pattern you can configure:
 * The **tempo**, in bips per minute

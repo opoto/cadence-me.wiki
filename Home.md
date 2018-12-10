@@ -4,7 +4,7 @@ This simple app helps to cadence your workouts without an annoying and continuou
 
 A workout is defined as a sequence of patterns, each defined as a specific line in the table.
 
-Click "**+**" symbol in the header line to create new patterns, or the trash icon at the right of a line to **delete** the corresponding pattern.
+Click "**+**" symbol in the header line to **create new patterns**, or the trash icon at the right of a line to **delete** the corresponding pattern.
 
 For each pattern you can configure:
 * The **tempo**, in bips per minute

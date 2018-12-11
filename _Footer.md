@@ -1,0 +1,1 @@
+[Privacy Policy](https://github.com/opoto/cadence-me/wiki/Privacy-Policy)
